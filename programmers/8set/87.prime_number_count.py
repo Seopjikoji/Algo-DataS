@@ -10,10 +10,13 @@ def solution(n):
                 divisor_list.append(j)
                 if j != i//j:
                     divisor_list.append(i//j)
+
+            if len(divisor_list) == 3:
+                break
+            
         if len(divisor_list) == 2:
             prime_count += 1
-        if len(divisor_list) == 3:
-            break
+
 
     return prime_count
 
