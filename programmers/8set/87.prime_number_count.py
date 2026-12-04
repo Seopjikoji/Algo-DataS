@@ -9,7 +9,7 @@ def solution(n):
     prime_check_list[0] = prime_check_list[1] = False
     
     # 순회하면서 배수 지우기
-    for murtiple in range(2, n+1):
+    for murtiple in range(2, int(n ** 1/2)+1):
         for index in range(murtiple * murtiple, n+1, murtiple):
             if prime_check_list[index]: 
                 prime_check_list[index] = False
